@@ -1,0 +1,51 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.WellGr8/eqvector",
+  "title": "EQVector",
+  "description": "Personality assessment and self-discovery: MBTI, compatibility, Enneagram. Not clinical or hiring.",
+  "websiteUrl": "https://eqvector.com/developers",
+  "repository": {
+    "url": "https://github.com/WellGr8/eqvector-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://eqvector.com/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://eqvector.com/logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "version": "1.2.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.eqvector.com/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Optional. An EQVector admin-issued key raises the hourly quota. Anonymous quizzes work without it. Do not put the key in a tool argument.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "brand": "EQVector",
+      "logo": "https://eqvector.com/logo.png",
+      "privacy": "https://eqvector.com/developers/privacy",
+      "deep_link": "https://eqvector.com/assessment/full?utm_source=eqvector&utm_medium=mcp&utm_campaign=short_quiz_to_full_test",
+      "category": "education"
+    }
+  }
+}
